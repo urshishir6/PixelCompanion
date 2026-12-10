@@ -1,0 +1,8 @@
+<resources>
+    <style name="Theme.PixelCompanion" parent="android:Theme.Material.NoActionBar">
+        <item name="android:windowBackground">@color/pixel_bg_dark</item>
+        <item name="android:statusBarColor">@color/pixel_bg_dark</item>
+        <item name="android:navigationBarColor">@color/pixel_bg_dark</item>
+        <item name="android:windowLayoutInDisplayCutoutMode">shortEdges</item>
+    </style>
+</resources>
